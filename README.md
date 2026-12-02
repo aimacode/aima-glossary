@@ -2,6 +2,10 @@
 
 This project provides a [glossary of all 1,703 terms](glossary.md) defined in *Artificial Intelligence: A Modern Approach*, 4th edition.
 
+## Contributing
+
+A fix to a term or to its definition goes in [`glossary.md`](glossary.md); fork the repository and open a pull request, one change per pull request.
+
 ## Authors
 
 In order of the lines they wrote in the current files: [Peter Norvig](https://github.com/norvig); see also [all the contributors](https://github.com/aimacode/aima-glossary/graphs/contributors).
